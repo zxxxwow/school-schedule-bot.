@@ -1,0 +1,20 @@
+# Python & environment
+venv/
+pycache/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Project files we don't want in repo
+schedule.db
+.env
+*.log
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
