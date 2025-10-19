@@ -10,9 +10,9 @@ from telegram import Update
 from telegram.ext import ApplicationBuilder, CommandHandler, ContextTypes
 
 # ---------- CONFIG ----------
-TELEGRAM_BOT_TOKEN = "8360708500:AAEjANRXR7pWgHNb6ecviO3h65KAyaPoZ5c"
-# Укажи свой Telegram numeric user id как ADMIN (например 123456789)
-ADMIN_TELEGRAM_ID = 1867886516
+import os
+TELEGRAM_BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "ВАШ_ТОКЕН_ЗДЕСЬ")
+ADMIN_TELEGRAM_ID = int(os.environ.get("ADMIN_TELEGRAM_ID", "0"))
 DB_PATH = "schedule.db"
 # ----------------------------
 
